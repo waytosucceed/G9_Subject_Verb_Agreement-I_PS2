@@ -1,0 +1,46 @@
+{
+  "heading": "G9NL_Subject Verb Agreement - I(Writing)",
+  "topics": [
+    {
+      "heading": "Subject Verb Agreement - I",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Insouciance,” which means “Casual lack of concern; carefree attitude.”",
+          "text_area": "",
+          "answer": ["She answered the difficult question with cheerful insouciance, as if it required no effort at all."]
+        },
+        
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Demesne,” which means “Land attached to a manor and retained for the owner’s use; domain or territory.”",
+          "text_area": "",
+          "answer": ["The villagers worked the fields that lay within the lord’s demesne."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Tapestry,” which means “A heavy woven cloth with designs, often hung on walls.”",
+          "text_area": "",
+          "answer": ["A grand tapestry depicting ancient battles hung across the castle wall."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b>The passage below contains several subject-verb agreement errors. <br>Read the passage carefully, rewrite the corrected passage, then mention the corrections you made.</b><br><br>The school photography club are one of the most popular clubs in the entire building. Everyone in the club spend hours perfecting their technique. The club president and the faculty advisor organises the annual photo walk every semester. Each of the members who join the advanced batch has to complete a basic course first.<br>Neither the darkroom equipment nor the digital cameras was available during the maintenance week. The collection of photographs were displayed in the main corridor for three days. Several of the images captures the beauty of everyday life remarkably well. Nobody among the senior members were willing to skip the final judging session. The photographer who capture the most creative shot receives a certificate.<br>Either the new recruits or the club secretary handle the registration process each year. Both the students and the principal praises the club for its contribution to school culture. Many believes photography is a vital life skill, and few disagrees with that view.",
+          "text_area": "",
+          "answer": [""]
+        },
+        {
+          "questionNo": 5,
+          "type": "long",
+          "question": "Write 150-200 words on <br> <b><u>A thing you did, despite being told not to.</u></b><br>It can be something fun, like a prank or something you did without caring much for it, like staying out late.<br>Make sure to use the correct subject-verb agreement. ",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
